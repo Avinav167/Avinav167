@@ -1,90 +1,65 @@
 # Hi, I'm Abhinav Kumar 👋
 
-## 🚀 About Me
-🎓 B.Tech Computer Science & Engineering Student at KIIT University, Bhubaneswar
+🎓 B.Tech CSE Student at KIIT University, Bhubaneswar
 
-💻 Passionate about Software Development, Artificial Intelligence, Machine Learning, and Data Structures & Algorithms
+💻 Aspiring Software Developer passionate about Full-Stack Development, AI/ML, and Problem Solving
 
-🌱 Currently learning:
-- Data Structures & Algorithms in Java
-- MERN Stack Development
-- AI & Machine Learning
-- System Design Fundamentals
-
-🎯 Career Goal:
-To become a Software Development Engineer and build impactful products using modern technologies.
+🚀 Currently learning DSA in Java, MERN Stack, and Machine Learning
 
 ---
 
-## 🛠️ Tech Stack
+## 💻 Tech Stack
 
-### Languages
-- Java
-- C
-- JavaScript
-- SQL
+**Languages:** Java • C • JavaScript • SQL
 
-### Frontend
-- HTML5
-- CSS3
-- React.js
+**Frontend:** HTML5 • CSS3 • React.js
 
-### Backend
-- Node.js
-- Express.js
-- FastAPI
+**Backend:** Node.js • Express.js • FastAPI
 
-### Database
-- MySQL
+**Database:** MySQL
 
-### Tools & Technologies
-- Git
-- GitHub
-- VS Code
-- IntelliJ IDEA
-- Postman
-
----
-
-## 📚 Currently Working On
-
-- Solving DSA problems daily
-- Building Full Stack Web Applications
-- Learning Machine Learning and Deep Learning
-- Strengthening Computer Science fundamentals
+**Tools:** Git • GitHub • IntelliJ IDEA • VS Code • Postman
 
 ---
 
 ## 🚀 Projects
 
 ### 🌐 Shabda Landing Page
-Responsive modern landing page built using HTML and CSS with mobile-first design principles.
+Responsive landing page built using HTML & CSS with mobile-first design.
 
 ### 🎨 Animated Sidebar Navigation
-Interactive navigation component with smooth animations and responsive layout.
+Interactive sidebar with smooth animations and responsive UI.
 
 ### 🧭 NavHive
-A smart navigation and route management project focused on improving user experience and accessibility.
+Navigation and route management project focused on user experience and accessibility.
 
 ---
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Avinav167&show_icons=true)
+![Abhinav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Avinav167&show_icons=true&theme=github_dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Avinav167&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Avinav167&layout=compact&theme=github_dark)
+
+---
+
+## 🎯 Current Focus
+
+- Data Structures & Algorithms
+- Full-Stack Web Development
+- Machine Learning Fundamentals
+- Placement Preparation
 
 ---
 
 ## 📫 Connect With Me
 
-💼 LinkedIn: www.linkedin.com/in/abhinav-kumar-77692a279
+📧 Email: avinavluv4@gmail.com
+
+💼 LinkedIn: https://www.linkedin.com/in/abhinav-kumar-3189b7300/
 
 🐙 GitHub: https://github.com/Avinav167
 
-📧 Email: avinavluv4@gmail.com
-
 ---
 
-### ⚡ Fun Fact
-I enjoy turning ideas into real-world projects and continuously learning new technologies to become a better developer every day.
+⭐ Always learning, building, and improving one project at a time.
